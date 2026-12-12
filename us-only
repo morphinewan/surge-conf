@@ -1,0 +1,19 @@
+# 需要美国节点的服务（DOMAIN-SET）
+# 由原 open-ai 规则重构，并合入原 OpenAI 策略相关域名
+# 行首点表示匹配该域名及其所有子域；无点表示精确匹配
+
+.ai.dev
+.anthropic.com
+.auth0.com
+.bing.com
+.chatgpt.com
+.claude.ai
+.grazie.ai
+.oaiusercontent.com
+.oaistatic.com
+.openai.com
+.stripe.com
+.stripe.network
+.webpubsub.azure.com
+.x.ai
+llm.zed.dev
