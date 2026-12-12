@@ -1,0 +1,37 @@
+# Google / YouTube 附加规则（RULE-SET）
+# 配合 DOMAIN-SET google 使用，承载纯域名列表无法表达的非域名规则
+# 顺序按匹配开销排列：关键字 → IP（no-resolve）→ 进程名 → User-Agent
+
+# ---- 域名关键字（兜底，开销高于域名索引）----
+DOMAIN-KEYWORD,appspot
+DOMAIN-KEYWORD,blogspot
+DOMAIN-KEYWORD,gmail
+DOMAIN-KEYWORD,google
+DOMAIN-KEYWORD,recaptcha
+DOMAIN-KEYWORD,youtube
+
+# ---- IP 网段（no-resolve，不触发 DNS）----
+IP-CIDR,172.110.32.0/21,no-resolve
+IP-CIDR,173.194.0.0/16,no-resolve
+IP-CIDR,216.73.80.0/20,no-resolve
+IP-CIDR,74.125.0.0/16,no-resolve
+IP-CIDR6,2620:120:e000::/40,no-resolve
+
+# ---- 进程名 ----
+PROCESS-NAME,BackupandSync
+PROCESS-NAME,com.android.vending
+PROCESS-NAME,com.google.android.gms
+PROCESS-NAME,com.google.android.gsf
+PROCESS-NAME,com.google.android.play.games
+
+# ---- User-Agent ----
+USER-AGENT,%E4%BA%91%E7%AB%AF%E7%A1%AC%E7%9B%98*
+USER-AGENT,*com.google.Drive*
+USER-AGENT,*com.google.ios.youtubemusic*
+USER-AGENT,*youtube*
+USER-AGENT,*YouTubeMusic*
+USER-AGENT,com.google.ios.youtube*
+USER-AGENT,com.google.ios.youtubemusic*
+USER-AGENT,Google.Drive*
+USER-AGENT,YouTube*
+USER-AGENT,YouTubeMusic*
