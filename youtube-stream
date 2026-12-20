@@ -1,0 +1,5 @@
+# YouTube 视频流规则（DOMAIN-SET）
+# 仅包含视频/音频流大流量域名；需在 Surge 配置中置于 google / google-extra 规则之前
+# 匹配后指向大流量专用代理组
+
+.googlevideo.com
