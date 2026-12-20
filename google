@@ -1,6 +1,7 @@
 # Google / YouTube 域名列表（DOMAIN-SET）
 # 行首点表示匹配该域名及其所有子域
 # 非域名规则（关键字/IP/进程/UA）见 google-extra
+# YouTube 视频流域名已拆至 youtube-stream（需在其之前匹配）
 
 .0emm.com
 .1e100.net
@@ -499,7 +500,6 @@
 .googleusercontent.com
 .googlevads-cn.com
 .googleventures.com
-.googlevideo.com
 .googlr.com
 .goolge.com
 .gooogle.com
