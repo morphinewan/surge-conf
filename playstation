@@ -1,0 +1,16 @@
+# PlayStation / Sony 规则集（DOMAIN-SET）
+# 用于屏蔽 PS5 系统升级及 PlayStation 相关服务
+# 行首点表示匹配该域名及其所有子域；无点表示精确匹配
+
+# PlayStation 核心及备用命名空间
+.playstation.net
+.playstation.com
+.playstation.org
+.sonyentertainmentnetwork.com
+.psndl.net
+
+# 索尼相关服务与遥测
+.scea.com
+.sie-rd.com
+telemetry.sony.com
+tracking.sony.com
