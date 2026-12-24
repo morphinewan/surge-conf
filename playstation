@@ -1,0 +1,6 @@
+# PlayStation / Sony 规则集（DOMAIN-SET）
+# 用于屏蔽 PS5 系统升级及 PlayStation 相关服务
+# 行首点表示匹配该域名及其所有子域
+
+.playstation.net
+.playstation.com
